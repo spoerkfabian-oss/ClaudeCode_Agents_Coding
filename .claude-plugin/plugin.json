@@ -1,0 +1,5 @@
+{
+  "name": "code-agents",
+  "description": "Planner, three code reviewers (one by default, a compared team review on request) and two pair coders for any project.",
+  "version": "1.0.0"
+}
